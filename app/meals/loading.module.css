@@ -1,0 +1,43 @@
+.loading {
+  text-align: center;
+  animation: loading 1.2s ease-in-out infinite;
+}
+
+.dots {
+  text-align: center;
+  font-size: 1.2rem;
+  color: #b89b84;
+}
+
+.dots::after {
+  content: 'Loading';
+  animation: dots 2s ease-in-out infinite;
+}
+
+@keyframes loading {
+  0% {
+    color: #e9e9e9e9;
+  }
+
+  50% {
+    color: #b89b84;
+  }
+
+  100% {
+    color: #e9e9e9e9;
+  }
+}
+
+@keyframes dots {
+  0% {
+    content: '.';
+  }
+
+  50% {
+    content: '..';
+  }
+
+  100% {
+    content: '...';
+  }
+}
